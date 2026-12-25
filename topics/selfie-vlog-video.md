@@ -8,7 +8,7 @@
 
 Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
 
-**41** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
+**44** curated prompts in this collection. Click any cover thumbnail to watch the HD result and try it online.
 
 </div>
 
@@ -34,6 +34,173 @@ Realistic front-camera selfie and everyday vlog AI video prompts with natural ha
       <details>
         <summary><sub>📋 View Prompt</sub></summary>
         <pre>Generate a strict 10-second, 9:16 vertical, 24fps photorealistic front-facing phone selfie video. Daytime; a young adult East Asian woman sits in the window seat of a car's back row. Maintain one continuous handheld selfie perspective throughout: she starts resting her cheek on her hand looking at the lens, lets go and tilts her head, gazes quietly for a moment, suddenly leans her face super close to the camera, and finally bursts into laughter, pulling back and dipping her head while covering her mouth with her sleeve.  Subject and First Frame. Open directly in the cheek-resting pose. Camera sits near eye level angled slightly downward, leaving a bit of headroom and cropping at the upper chest. She has near-center-parted long straight dark brown hair with an uncovered forehead and both sides draping down her chest; the window side catches chestnut-brown highlights in the sun. Dark brown eyes, slender lashes, slightly upturned outer corners, warm light-pink eyelids, and natural rosy-red lips. Just below the outer corner of the eye on the left side of the frame sticks a tiny bright blue heart decal with faint glitter specks beside it. She wears a deep red wide-neck knit top with long ribbed cuffs covering half her palm, paired with a narrow black choker and two layered thin silver chains with tiny blue pendants.  Lighting and Space. Above is a beige-brown car headliner, behind her a brown seat headrest, and outside the window only a sliver of sky and blurred street. Low-angle warm sunlight slants into the cabin from front-left, brightening one side of her nasal bridge while casting a crisp shadow across the other. Thin hair shadows fall across her brow bone, outer eye corner, and cheek, shifting gently as she tilts her head. Lit cheek skin glows warm peach while shadows retain natural skin tone. Timed Action, Composition, and Expression: 0.00–1.25s: A red sleeve rises from the lower-left, her palm cupping that side's cheek and nudging the soft flesh slightly upward, creating a hint of asymmetry at her mouth corners. Chin tucked lightly, she looks up at the lens with closed lips. Keep this opening second calm with only minimal eye and handheld motion. 1.25–2.25s: She gives one light blink, opens her palm, and lets her fingertips slide down her cheek to her jawline before the red sleeve drops out of the lower-left corner. Her crown tilts slowly toward the right side of the frame, slanting her eye-line as long hair slides down beside her face. Once her hand clears, the black choker and layered silver chains come fully into view. 2.25–4.50s: Hold the tilted full-face close-up with the choker still visible along the bottom edge. She looks toward the lens, gaze occasionally dipping slightly as if checking herself on the phone screen. Her lips part gently; past the three-second mark, a faint smile flickers at the corners before she suppresses it. Hold this pose long enough to clearly show the blue heart under her eye and fine hair shadows across her face. 4.50–5.65s: She abruptly leans her face close toward the phone. In under a second, her forehead crosses the top border, shoulders and car window exit the frame, and her eyes, nasal bridge, and lips enlarge in turn. The red cuff and slightly curved fingers re-enter from the lower-left, knuckles resting lightly against the corner of her mouth while fingertips cast a small shadow onto her lit cheek. 5.65–7.65s: Reaches the closest position of the clip. Her nose tip sits dead center; the eye on the upper-left and its blue heart hug the edge while the other eye is partly cropped off. Below, only part of her lips, knuckles, and red cuff remain visible. Keep the slightly enlarged nose-tip perspective natural to close-up phone cameras. She holds open-eyed for an instant, then around 6.8–7.0s slowly squints and closes her eyes as her cheeks lift slightly, holding closed for half a beat. 7.65–8.40s: She pulls swiftly backward, bringing her full face, chin, and choker back into frame. Simultaneously, her face retreats out of direct golden sun into cooler cabin shade, erasing the sharp light-shadow split along her nose. Eyes still squinted shut, both mouth corners finally curl upward into a broad smile as her head dips downward. 8.40–10.00s: She covers her mouth with her hand wrapped inside the red sleeve, leaving her crescent-smiling eyes and nose tip peeking above her fingers. Head and shoulders bounce lightly twice with laughter while long hair drapes forward on both sides, partly framing her cheeks. In the final half-second, still laughing, her face tilts out toward the lower-left, revealing more of the brown headrest and bright car window on the right. End cleanly mid-motion.   Negative Prompts: hard cuts, multi-camera, orbiting camera, third-person view, uniform digital zoom, laughing at the start, exaggerated wide mouth, continuous lip-sync, blue heart switching sides, blue gems on both cheeks, floating necklaces, fingers clipping through lips, extra fingers, deformed nose tip, fisheye circular frame, plastic skin smoothing, ring-light catchlights, constant orange lighting throughout, heavy strobing, ending freeze-frame, fade to black, subtitles, watermarks.</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/dark-room-selfie-grimaces-9s"><img src="../assets/thumbs/dark-room-selfie-grimaces-9s.jpg" alt="Nine-Second Dark-Room Selfie Grimaces" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/dark-room-selfie-grimaces-9s">Nine-Second Dark-Room Selfie Grimaces</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/bobolv235824/status/2134963616592138563">x.com</a></sub><br/><sub>#Selfie Vlog #Close-Up #Portrait</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/dark-room-selfie-grimaces-9s"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>I. Overall
+
+A realistic 9-second vertical 9:16, 24fps video. A young adult woman in a dark room turns on her phone's front camera and, lit by one small white light beside the lens, casually records herself making a series of faces and laughing. Only she appears. The phone stays in her hand: close at first, arms extended mid-shot with the frame backing off to above chest level, then pulled back in as she tilts her head for a short playful look at the lens. One continuous shot at real-life speed.
+
+The first focus is her gray-blue eyes under wispy pale bangs. Within seconds her attention moves from below the screen to above it, then snaps back to the lens. Up close, lashes cast fine shadows and lip highlights split into small segments as she purses. Pulled back, her arm extension, head tilt and slight shoulder lift are clear. The final close approach carries a smile, as if she found the earlier faces funny and wants one more try.
+
+II. Fixed Appearance
+
+A woman in her twenties with a narrow oval face, full forehead curve, soft cheekbones, slight fullness under the eyes, tapering to a small chin with a soft tip. Clean frontal contour; when tilted, the cheek near the shoulder compresses slightly and the other jawline runs below the ear. Head tipped back reveals the underside chin-to-neck transition with real soft-tissue thickness.
+
+Soft light gray-brown brows, sparse inner ends with a few short upward hairs, low arch, tapered tails partly under bangs. Large, slightly long eyes; outer corners extend gently. Gray-blue iris with a thin darker outer ring and slightly deeper near the pupil; small bright white catchlights. Looking up raises the upper lids, the iris top hides under them and a crescent of white shows below, with clear gaze direction.
+
+Long upper lashes in small clusters, slightly lifted at the outer ends; thin black liner extends along the roots. Shorter lower lashes with uneven spacing. Faint champagne shimmer near the inner corners and lower lid center changes on blinks. A shallow natural crease under the eyes lifts on smiling and narrows them. Slight asymmetry in eyelid timing, like a real response to nearby light.
+
+A slender nose bridge catches a soft narrow light line, ending in a small bright point on the rounded tip. Faint gray-pink shadow at the alae. Sheer rose-bean-pink lips with a soft Cupid's bow, fuller lower lip, slightly deeper inner color and diffused edges. Closed lips leave a thin dark seam. On smiling, one corner lifts first and the other follows, keeping subtle asymmetry.
+
+III. Skin, Hair, Clothing
+
+Fair, slightly cool skin with natural pink cheeks. Blush spreads below the lower lids, stronger at the outer cheeks and fading toward the alae. Several tiny light-brown moles sit under the image-left eye and on that cheek, moving with the face. In close white light, fine pores and tonal variation show on forehead, beside the nose and on the chin. Thinner under-eye skin, slightly darker mouth corners and soft shadow near the hair sides. Light foundation texture, with detail retained in the brightest cheek areas.
+
+Very pale creamy-blonde hair, silvery white at the lit crown, soft beige-gold in shade, slightly dark gray-brown roots. Long past the chest, mostly straight with slightly irregular ends. Natural crown volume, slightly off-center part. Thin airy bangs with wisps near brows and lids, gaps showing the forehead. Small silver clips near the temples hold side hair and glint on turns. Short face-framing strands and flyaways outside the silhouette.
+
+Hair has weight: on a head lift, scalp hair moves first while long hair on the shoulders, caught by sweater fuzz, slides later. On changing tilt, the ends swing slightly in the previous direction before settling on the clothes. Near the lens, a few bangs may sweep the brow tails and cast fine shadows. Gaps between strands show varied depth; the brightest silver sheen moves slowly along the curved crown.
+
+A soft, thick white off-shoulder knit sweater with a wide neckline below the collarbones and rounded bare shoulders. Loose sleeves with fine horizontal knit ridges and faint light-gray horizontal stripes in the white fuzz. Arms reaching toward the lens enlarge the nearest sleeve sections at the bottom, edges slightly soft. Pulling the phone back bends the elbows, stacking soft folds and raising the shoulder neckline slightly. Long hair stays over the fabric, casting a faint shadow on white.
+
+IV. Space and Phone Perspective
+
+A near-black matte wall with very subtle dark-gray variation. She stands away from it; no obvious shadow, door frame, furniture or lights behind. The only clear source is beside the phone lens, front and slightly above, clean neutral white. Light concentrates on her: nose tip, lower lip, eyes and crown show different reflections, cheeks get broad soft light, and shadow remains under the jaw. The black background sets off pale blonde strands, their edges fading naturally into darkness.
+
+Slight phone front-camera wide-angle perspective. Opening very close, nose slightly forward, side hair cropped by the vertical edges. As the arms extend, the face shrinks, shoulders and sleeves enter, and black space opens above the head. The hand holding the phone stays out of frame. Forward and return paths form faint arcs, with tiny lateral drift as the wrist adjusts. Her gaze keeps finding the lens, so she feels aware of her own phone.
+
+V. Continuous Nine-Second Performance
+
+0.00–0.42 | Head Down into Frame
+
+First frame close to her face, crown cropped by the top edge, pale bangs falling over the forehead, eyes half-open and gaze low on the screen. Chin slightly tucked, lips lightly pressed, cheeks relaxed. She leans closer; lids lift quickly, brows barely move, lips part first at the center. The chin rises a beat later so the expression starts clearly at the eyes.
+
+0.42–0.95 | Sudden First Grimace
+
+Her gaze shoots up, white shows clearly under the eyes, mouth opens, jaw drops and tongue tip passes over the lower lip center, slightly down. At about 0.77s, eyes, nose tip and lips nearly fill the frame; bangs sit near the eye corners and the nose highlight is bright. The grimace is quick, as if improvised. Mouth corners stay relaxed, nostrils flare slightly with the open mouth, gaze remains directional.
+
+0.95–1.65 | Chin Lifts
+
+Eyes still look up as the head tips back from level. The chin rises in frame and the neck emerges from under the jaw. Tongue flattens naturally, tip resting on the lower lip and pressing it slightly down, splitting the gloss. Side hair slides back from the cheeks, revealing more contour. Her phone hand lowers slightly, shifting the view from frontal to a mild low angle so the chin lift is visible.
+
+1.65–2.45 | First Head-Back Peak
+
+Head tips further back, nape shortens, front neck lengthens, shoulders stay relaxed. The camera sees the underside of the nose tip, upper lip and jaw arc. At about 2.30s, the chin is closest to the lens, the neck is centered and two long hair sections hang beside it. Tongue begins retreating behind the lower lip, upper incisors briefly show, mouth still open. The head decelerates naturally at the peak, letting hair keep sliding for a moment.
+
+2.45–3.18 | Gaze Returns First
+
+Keep the chin raised; tongue fully retracts, teeth are covered by lips and the jaw closes gently. Eyes look down from above the nose back to the phone lens. At about 3.08s, lips are closed with the face still clearly tilted up, creating a brief looking-down-at-camera expression. The phone starts moving away, the crown re-enters and black background appears around the hair.
+
+3.18–4.05 | Tilt to Image Right
+
+Relax the nape and bring the head forward while tilting the crown to image right and the chin toward image left, eyes forming a diagonal line. Direct gaze, mouth corners loose, tongue tip out again. The mouth opens less this time; tongue tip rests at the lower-lip edge with a teasing look. Hair gathers toward the lower side and the higher cheek is exposed. The phone keeps moving forward as neckline and shoulders enter.
+
+4.05–4.95 | Arms Extend, Brief Gaze Down
+
+Keeping the crown right, both hands push the phone to near arm's length. Two white sweater sleeves reach from the lower corners toward the lens in strong near-large/far-small perspective. At about 4.60s a small tongue tip is still visible; then she retracts it, closes her lips gently, lowers her lids and briefly looks away. By 4.92s the head is still tilted but the face is calm. The camera has one very slight rebound as the arms straighten.
+
+4.95–5.68 | Second Head-Back
+
+She quickly straightens the tilted head, gaze sliding up along the upper lids, followed by a chin lift, parted lips and a little tongue tip. At about 5.40s the head is centered, shoulders nearly level, long hair falling in two sections over the chest and white sleeves occupying the lower corners. By 5.65s her face tilts up, neck extended, with clear black space between crown and top edge. The second head-back is clear but shorter and quicker; the phone stays far, showing upper body and facial reaction together.
+
+5.68–6.30 | Gaze Drops, Preparing to Smile
+
+Tongue retracts, lips stay parted for an instant showing a line of teeth, then close softly. Her eyes lower to the lens first, then the chin falls and throat and neck lines relax. At about 6.15s the face is still slightly raised but her eyes meet the viewer. Mouth corners begin to lift, the crown moves toward image left and the near shoulder rises slightly. Long sleeves withdraw from the bottom edge as elbows bend.
+
+6.30–7.15 | Tilt to Image Left, Smile Emerges
+
+She tilts toward the lifted shoulder; cheek-to-shoulder distance closes quickly, hair pinched between them and gently arching. At about 6.92s lips are closed and the smile is clear, cheeks push up and lower lids lift slightly. Gaze stays on the lens, as if waiting for the viewer to smile. Bending her elbows brings the phone closer, enlarging the face as the neckline drops out. At maximum tilt she pauses briefly while the smile keeps deepening.
+
+7.15–8.05 | Switch Sides Smiling
+
+Shoulder drops; head moves from image left through center toward right, eyes always on the lens. Faster through center, then naturally slower on the other side. At about 7.70s the crown is right and mouth corners stay lifted while pale blonde face-framing strands still swing in the previous direction. Both hands keep drawing the phone toward her face, wrists adjusting slightly upward to hold the eyes in the upper frame. She almost immediately tilts left again, light and quick, like a smiling head wobble.
+
+8.05–8.62 | Back to Close-Up
+
+Crown tilts to image left again, chin points lower right. Face close to the phone; pale blonde hair fills the lower frame, a little white sleeve remains at lower left, and only a small area of black background sits beside the face. At about 8.46s she smiles closed-mouth at the lens, with under-eye pink and small mouth-corner creases visible. Lids lower gently until her eyes nearly squint, head stays tilted and a few strands fall slowly past the cheek.
+
+8.62–9.00 | Final Small Action
+
+Just as the smile is about to settle, her eyes flick upward again and a white crescent shows between iris and lower lid. Mouth corners keep their curve, lips part slightly and a tiny tongue tip appears briefly. Hold the close tilted composition and end directly as the expression just forms, with hair still moving.
+
+VI. Continuity and Exclusions
+
+Play at real handheld selfie speed. Each expression change allows slight timing offsets among eyes, chin and shoulders. First head-back is stretched, second crisp; final left-right head moves are light and continuous. Keep the brief gap between tongue retraction and lip closure, and the quiet eye contact before smiling. Time blocks guide performance only; all sections join naturally. No cuts, jump frames, slow motion, loops, freezes or fades.
+
+Focus follows the eyes; the nearest hair strands may soften slightly and fast head turns may add natural motion blur at the ends. Brightness changes smoothly with distance; knit detail remains visible in the brightest sweater areas and slight phone sensor noise remains in shadows. Avoid large overexposure, studio rim light, dreamy soft focus, heavy sharpening, plastic skin, over-smoothing and beauty face-slimming. No facial feature swaps when pulling back, no chin-length change from low angles, no invented teeth. Keep iris color stable, gaze synchronized and eye whites natural. Tongue tip always emerges between the lips, soft in shape, with continuous in-and-out motion.
+
+No other people, mirror reflections, phone bezel, camera UI, subtitles, stickers, brand logos or watermarks. No dialogue or lip-sync singing; only natural breathing and faint fabric rustle.
+
+Prioritize recognizable details across angles: moles under the eye, slightly uneven mouth corners and pale blonde brow-tail wisps stay in place. The ending close-up echoes the opening so the same face is instantly recognizable, and the shift from head-down pursed lips to relaxed smile is clear. The final eye flick is light, like sneaking one more grimace before recording ends. End naturally before she can fully collect the smile.</pre>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life"><img src="../assets/thumbs/urban-girl-daily-vlog-day-in-the-life.jpg" alt="Urban Girl Daily Vlog: Day in the Life" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life">Urban Girl Daily Vlog: Day in the Life</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>16:9</code> · <a href="https://x.com/WAdam_bossman/status/2134583586225275287">x.com</a></sub><br/><sub>#Selfie Vlog #Handheld #Night</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/urban-girl-daily-vlog-day-in-the-life"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>Specs
+24s, 16:9 landscape, 24fps.
+
+CHARACTER LOCK
+The heroine is the sole lead; face, bone structure, skin texture and hairstyle must match the reference image exactly throughout; do not lock the reference pose, expression or original clothing; no face swap.
+Outfit: only a fitted light-gray ribbed thin-strap long bodycon dress throughout, with a minimalist thin collarbone chain and black shoulder bag; switch to beige double-strap fuzzy slippers when going out in the evening. No coat, cardigan or shawl at any time.
+
+Audio
+Upbeat, dynamic urban daily-vlog electro-pop rhythm with drum hits precisely on cuts; layer subtle real ambient sound (sliding glass door, straw piercing milk tea, keyboard taps, yakitori-shop voices, elevator doors opening/closing); no dialogue, narration or subtitles; music at 0.35 volume under ambience.
+
+Overall Style
+100% real phone/mirrorless casual daily-vlog look, natural lifestyle light with slight authentic handheld shake and breathing, occasional natural defocus and quick cuts, real skin texture and fabric drape; reject polished staging, fake studio light and over-smoothing.
+
+Global Continuity
+Route: modern sidewalk → warm-wood floor-to-ceiling-window café → illuminated night shopping street and white porcelain subway passage → warm-yellow-lit Japanese yakitori shop with red curtain → champagne-gold mirrored elevator.
+Lighting: bright natural daylight on street and in café, even cool-white overhead light in subway, cozy warm yellow in yakitori shop, soft mirrored top light in elevator.
+Color 60:30:10: neutral grays/whites and warm wood 60%, light-gray dress and dark long hair 30%, warm food and night streetlights 10%.
+Camera: 1.0x real-time speed throughout; alternate POV downward shots, handheld front-camera selfies and fixed table/room angles with jump cuts; use a real milk-tea-cup-into-lens occlusion transition mid-way.
+
+B 0–8s | Street selfie walk + café door and window brunch
+Handheld front selfie; woman alone in light-gray thin-strap long dress with black shoulder bag walks quickly along sidewalk. First slightly lowers head looking at camera for two steps, then naturally turns right to look at roadside parked e-bikes and traffic; quick cut past white roadside railing and green storefronts, breeze moves her long hair.
+POV reaches glass café door, reaches out and pulls the wooden-handle glass door with a Pull sign into warm interior; cut to top-down of coffee cup and white plate croissant burger on round wooden table, right hand enters frame and pulls white plate closer; cut to fixed tabletop camera: woman sits by floor-to-ceiling window, holds paper-wrapped croissant in both hands, takes a bite, chews while casually turning to glance at high-rises outside.
+Camera: handheld front-selfie jump-cut follow → POV pull-open push-in to tabletop top-down, then fixed window-side medium close-up.
+
+C 8–13s | Home gaming + milk-tea lens block transition
+Low-angle fixed camera on computer desk; woman walks over and sits in black-orange gaming chair beside sunlit white sheer curtain, puts on over-ear headphones, types on keyboard and clicks mouse, then rests cheek on one hand staring at screen; picks up milk tea with purplish-red fruit pulp clinging to cup walls, pokes black straw into cup, lowers head for a big sip, then lifts head to camera and thrusts cup at lens until it fills frame as occlusion transition.
+Camera: fixed low-angle desk medium shot → milk-tea-cup lens occlusion.
+
+D 13–20s | Slippers out + night subway + yakitori skewers
+As cup moves away, seamless cut to POV vertical top-down of light-gray ribbed long dress hem and beige double-strap fuzzy slippers stepping on stone pavement; fast cut to handheld selfie at illuminated night shopping-street entrance, then POV walking quickly through busy white subway passage, then woman on upward escalator taking handheld selfie looking at camera.
+Ultra-brief fast cuts of two dish close-ups: caviar toast on blue-green plate cut to bamboo woven round plate with raw chicken skewers and zucchini slices; cut to Japanese yakitori bar with warm yellow light and red noren curtain, woman at wooden table holds skewer and takes a big bite, cheeks puffed chewing naturally, then looks down and picks up side dish with chopsticks.
+Camera: top-down steps cut night-street selfie cut passage follow cut escalator selfie → two food close-ups cut bar fixed medium close-up.
+
+E 20–24s | Night elevator mirror smile ending
+Handheld selfie through warm-yellow corridor into champagne-gold mirrored elevator; mirror behind clearly reflects her back and long hair; camera moves slightly closer, she raises other hand and naturally hooks/adjusts black bag strap and thin dress strap on left shoulder, lightly tosses hair, finally tilts head slightly and looks straight at camera with relaxed, playful smile.
+Camera: corridor follow into elevator cut handheld close-up selfie.
+
+Negative
+Outerwear, fuzzy cardigan, knitwear, shawl, outfit change, face swap, facial distortion, extra fingers, limb clipping, stiff posed movement, fake studio lighting, animation, CG plastic look, over-smoothing beauty filter, dragging slow motion, crushed black shadows, on-screen subtitles, garbled signage, watermark, lens distortion.
+
+Production Notes
+Generate in segments then stitch: B 8s, C 5s, D 7s, E 4s; D continues from C, with seamless milk-tea-cup occlusion transition. Retained real minor flaw: one line of small product-label text on the cup body (not subtitles).</pre>
+      </details>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile"><img src="../assets/thumbs/car-selfie-gentle-smile.jpg" alt="Car Selfie Gentle Smile" width="100%" /></a><br/>
+      <strong><a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile">Car Selfie Gentle Smile</a></strong><br/>
+      <sub><a href="https://www.museaigen.com/models/muse-video">Muse Video</a> · <code>9:16</code> · <a href="https://x.com/kkkm2238/status/2134239874442289311">x.com</a></sub><br/><sub>#Selfie Vlog #Portrait #Handheld</sub><br/>
+      <sub><a href="https://www.museaigen.com/gallery/car-selfie-gentle-smile"><strong>▶ Watch HD & Try →</strong></a></sub>
+      <details>
+        <summary><sub>📋 View Prompt</sub></summary>
+        <pre>0-3s: she looks at the camera calmly, blinks slowly, a few loose strands move gently. 3-6s: she tilts her head slightly and gives a faint, soft smile. 6-10s: she glances out the window briefly, then looks back at the camera relaxedly. Slight handheld selfie sway throughout, as if holding the phone at arm's length; the car moves slowly, street scenery glides past outside; soft overcast daylight, slow natural motion, consistent face throughout. Avoid: face distortion, changing or morphing face, identity change, deformed hands, extra fingers or arms, fast movement, flickering, warping background or car interior, sudden zoom, exaggerated expression.</pre>
       </details>
     </td>
     <td width="33.3%" valign="top">
